@@ -1,0 +1,5 @@
+.venv/
+.ipynb_checkpoints/
+prueba/
+resultados/*.h5f.*
+resultados/checkpoint
