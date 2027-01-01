@@ -3,3 +3,5 @@
 prueba/
 resultados/*.h5f.*
 resultados/checkpoint
+resultados_5M/*.h5f.*
+resultados_5M/checkpoint
